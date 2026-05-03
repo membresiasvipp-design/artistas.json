@@ -1,0 +1,123 @@
+{
+  "carpetas_especiales": {
+    "grupo 5": "Grupo 5",
+    "corazon serrano": "Corazon Serrano",
+    "corazón serrano": "Corazon Serrano",
+    "agua marina": "Agua Marina",
+    "armonia 10": "Armonia 10",
+    "armonía 10": "Armonia 10",
+    "los mendez": "Los Mendez",
+    "los méndez": "Los Mendez",
+    "caribeños de guadalupe": "Caribeños de Guadalupe",
+    "la unica tropical": "La Unica Tropical",
+    "papillon": "Papillon",
+    "la bella luz": "La Bella Luz",
+    "los mirlos": "Los Mirlos",
+    "los shapis": "Los Shapis",
+    "chacalon": "Chacalon",
+    "rafaga": "Rafaga",
+    "los angeles azules": "Los Angeles Azules",
+    "la sonora dinamita": "La Sonora Dinamita"
+  },
+
+  "generos_por_artista": {
+
+    // ================= SALSA =================
+    "maelo ruiz": "Salsa",
+    "grupo niche": "Salsa",
+    "niche": "Salsa",
+    "el gran combo": "Salsa",
+    "gran combo": "Salsa",
+    "oscar d leon": "Salsa",
+    "óscar d león": "Salsa",
+    "hector lavoe": "Salsa",
+    "héctor lavoe": "Salsa",
+    "willie colon": "Salsa",
+    "willie colón": "Salsa",
+    "frankie ruiz": "Salsa",
+    "marc anthony": "Salsa",
+    "victor manuelle": "Salsa",
+    "víctor manuelle": "Salsa",
+    "gilberto santa rosa": "Salsa",
+    "eddie santiago": "Salsa",
+    "luis enrique": "Salsa",
+    "la india": "Salsa",
+
+    // Salsa Perú
+    "daniela darcourt": "Salsa",
+    "josimar": "Salsa",
+    "brunella torpoco": "Salsa",
+    "yahaira plasencia": "Salsa",
+    "paula arias": "Salsa",
+    "son tentacion": "Salsa",
+
+    // ================= MERENGUE =================
+    "juan luis guerra": "Merengue",
+    "elvis crespo": "Merengue",
+    "olga tañon": "Merengue",
+    "olga tanon": "Merengue",
+    "wilfrido vargas": "Merengue",
+    "eddy herrera": "Merengue",
+
+    // ================= BACHATA =================
+    "romeo santos": "Bachata",
+    "aventura": "Bachata",
+    "prince royce": "Bachata",
+    "frank reyes": "Bachata",
+    "zacarias ferreira": "Bachata",
+
+    // ================= VALLENATO =================
+    "carlos vives": "Vallenato",
+    "silvestre dangond": "Vallenato",
+    "diomedes diaz": "Vallenato",
+    "diomedes díaz": "Vallenato",
+    "jorge celedon": "Vallenato",
+    "jorge celedón": "Vallenato",
+    "binomio de oro": "Vallenato",
+    "los inquietos": "Vallenato",
+    "felipe pelaez": "Vallenato",
+
+    // ================= REGGAETON =================
+    "bad bunny": "Reggaeton",
+    "daddy yankee": "Reggaeton",
+    "don omar": "Reggaeton",
+    "karol g": "Reggaeton",
+    "rauw alejandro": "Reggaeton",
+    "feid": "Reggaeton",
+    "ozuna": "Reggaeton",
+    "j balvin": "Reggaeton",
+    "nicky jam": "Reggaeton",
+
+    // ================= DEMBOW =================
+    "el alfa": "Dembow",
+    "rochy rd": "Dembow",
+    "chimbala": "Dembow",
+
+    // ================= ROCK INTERNACIONAL =================
+    "queen": "Rock",
+    "guns n roses": "Rock",
+    "metallica": "Rock",
+    "nirvana": "Rock",
+    "coldplay": "Rock",
+    "u2": "Rock",
+    "bon jovi": "Rock",
+    "the beatles": "Rock",
+    "rolling stones": "Rock",
+    "ac dc": "Rock",
+
+    // ================= ROCK PERUANO =================
+    "libido": "Rock Peruano",
+    "mar de copas": "Rock Peruano",
+    "amen": "Rock Peruano",
+    "amén": "Rock Peruano",
+    "zen": "Rock Peruano",
+    "rio": "Rock Peruano",
+    "arena hash": "Rock Peruano",
+    "los nose quien": "Rock Peruano",
+    "los nose quien y los nose cuantos": "Rock Peruano",
+    "pedro suarez vertiz": "Rock Peruano",
+    "pedro suárez vertiz": "Rock Peruano",
+    "miki gonzalez": "Rock Peruano",
+    "miki gonzález": "Rock Peruano"
+  }
+}
